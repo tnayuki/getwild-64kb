@@ -18,3 +18,7 @@ Run this command from the project directory to create `GETWILD.exe`.
 “Get Wild” by TM NETWORK. Lyrics by Mitsuko Komuro and music by Tetsuya Komuro.
 
 Thanks to みおせ (miosesarma) for sharing the [MIDI arrangement](https://piapro.jp/t/M1H9) used for the accompaniment.
+
+## License
+
+The source code in this repository is under the [MIT License](LICENSE). This is an unofficial fan work: the license covers only the code written for it. It does not cover the data that reproduces the song, its lyrics, the MIDI arrangement or the drawings, in `artwork.inc` and elsewhere in the source, and grants no rights to the song, the original animation or its characters, which belong to their respective owners.
